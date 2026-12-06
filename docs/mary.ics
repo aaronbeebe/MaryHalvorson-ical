@@ -3,10 +3,50 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270114T203000Z
+SUMMARY:Mary Halvorson & Marc Ribot
+UID:47d35645-5841-4728-8bbf-77f656704834@47d3.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Close Up\, 154 Orchard St\, New York\, NY 10002\, USA
+DTSTART:20261209T223000Z
+SUMMARY:Alden Hellmuth
+UID:b94614ea-3576-4182-9e1b-4aa3c6d88520@b946.org
+URL:https://www.maryhalvorson.com/event-details/alden-hellmuth
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270115T203000Z
+SUMMARY:Mary Halvorson & Emmanuel Michael
+UID:1a031ad9-0448-42f4-a07c-966690988304@1a03.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270113T203000Z
+SUMMARY:Mary Halvorson & Joe Morris
+UID:4396262b-2b78-483d-a1ea-04990d50b241@4396.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
 LOCATION:The Bug Theatre\, 3654 Navajo St\, Denver\, CO 80211\, USA
 DTSTART:20261212T190000Z
 SUMMARY:Tomeka Reid Quartet
-UID:2dd86656-64f0-4476-bdea-1deae51eb06e@2dd8.org
+UID:29e7ba9c-d831-4753-9e3b-933967167a1e@29e7.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-67
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270116T203000Z
+SUMMARY:Mary Halvorson & Bill Frisell
+UID:654c0e7d-47bb-4151-8984-1b41fb99af3e@654c.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
 END:VEVENT
 END:VCALENDAR
