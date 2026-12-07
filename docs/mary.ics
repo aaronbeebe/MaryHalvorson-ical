@@ -3,18 +3,10 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270114T203000Z
-SUMMARY:Mary Halvorson & Marc Ribot
-UID:47d35645-5841-4728-8bbf-77f656704834@47d3.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
 LOCATION:Close Up\, 154 Orchard St\, New York\, NY 10002\, USA
 DTSTART:20261209T223000Z
 SUMMARY:Alden Hellmuth
-UID:b94614ea-3576-4182-9e1b-4aa3c6d88520@b946.org
+UID:1ce8b25a-375d-466d-a547-f54c450e77a2@1ce8.org
 URL:https://www.maryhalvorson.com/event-details/alden-hellmuth
 END:VEVENT
 BEGIN:VEVENT
@@ -22,7 +14,7 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270115T203000Z
 SUMMARY:Mary Halvorson & Emmanuel Michael
-UID:1a031ad9-0448-42f4-a07c-966690988304@1a03.org
+UID:f3a7930b-a8b9-4ccc-b6db-47a4c6aec050@f3a7.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 BEGIN:VEVENT
@@ -30,7 +22,7 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270113T203000Z
 SUMMARY:Mary Halvorson & Joe Morris
-UID:4396262b-2b78-483d-a1ea-04990d50b241@4396.org
+UID:c55a988a-fe3a-4fb4-a360-4ba85e99c661@c55a.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
 END:VEVENT
 BEGIN:VEVENT
@@ -38,15 +30,23 @@ DURATION:PT2H
 LOCATION:The Bug Theatre\, 3654 Navajo St\, Denver\, CO 80211\, USA
 DTSTART:20261212T190000Z
 SUMMARY:Tomeka Reid Quartet
-UID:29e7ba9c-d831-4753-9e3b-933967167a1e@29e7.org
+UID:e60e080a-c75b-433f-a9c7-d88646aadef4@e60e.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-67
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270114T203000Z
+SUMMARY:Mary Halvorson & Marc Ribot
+UID:0fb2657a-783f-4fb6-ae04-4a43434ba320@0fb2.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270116T203000Z
 SUMMARY:Mary Halvorson & Bill Frisell
-UID:654c0e7d-47bb-4151-8984-1b41fb99af3e@654c.org
+UID:75d137e8-1150-48bb-a220-57ce229a19c2@75d1.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
 END:VEVENT
 END:VCALENDAR
