@@ -3,50 +3,50 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:The Bug Theatre\, 3654 Navajo St\, Denver\, CO 80211\, USA
-DTSTART:20261212T190000Z
-SUMMARY:Tomeka Reid Quartet
-UID:4abd9a16-4370-4164-b950-29ddbf62a42f@4abd.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-67
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270116T203000Z
 SUMMARY:Mary Halvorson & Bill Frisell
-UID:a84e41c9-e3d5-4b79-a671-097e18f1be47@a84e.org
+UID:0ef64c6d-0d01-4331-b0b2-f8c537e8b9f7@0ef6.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270113T203000Z
-SUMMARY:Mary Halvorson & Joe Morris
-UID:6149d6cb-f0b3-4ad1-b213-ebf443221b63@6149.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:Close Up\, 154 Orchard St\, New York\, NY 10002\, USA
-DTSTART:20261209T223000Z
-SUMMARY:Alden Hellmuth
-UID:ddfe349d-1ad5-4d7d-92ac-0047b70e2776@ddfe.org
-URL:https://www.maryhalvorson.com/event-details/alden-hellmuth
+LOCATION:The Bug Theatre\, 3654 Navajo St\, Denver\, CO 80211\, USA
+DTSTART:20261212T190000Z
+SUMMARY:Tomeka Reid Quartet
+UID:8b17b158-b45d-47f8-87db-0f313cb1625f@8b17.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-67
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270115T203000Z
 SUMMARY:Mary Halvorson & Emmanuel Michael
-UID:d11447ac-1d51-464e-94c9-77f08c7e0528@d114.org
+UID:cd620a45-8b3e-41af-a94c-ac40d38c9529@cd62.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Close Up\, 154 Orchard St\, New York\, NY 10002\, USA
+DTSTART:20261209T223000Z
+SUMMARY:Alden Hellmuth
+UID:50ab3f4c-6373-4faf-afb9-abfc35240dd4@50ab.org
+URL:https://www.maryhalvorson.com/event-details/alden-hellmuth
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270113T203000Z
+SUMMARY:Mary Halvorson & Joe Morris
+UID:74e927be-00f5-4957-93ef-e183efe1e07a@74e9.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270114T203000Z
 SUMMARY:Mary Halvorson & Marc Ribot
-UID:180521d5-1b94-4b96-9409-ce969196755e@1805.org
+UID:d0f08680-7d69-4a8f-9b8b-f9b9aa69e510@d0f0.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
 END:VEVENT
 END:VCALENDAR
