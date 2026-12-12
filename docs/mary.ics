@@ -6,23 +6,23 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270114T203000Z
 SUMMARY:Mary Halvorson & Marc Ribot
-UID:5bf3bd8b-95f9-4b50-bd42-30b6366e2fab@5bf3.org
+UID:22eb0651-c8e5-4caa-89fc-d14112f51c78@22eb.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:Close Up\, 154 Orchard St\, New York\, NY 10002\, USA
-DTSTART:20261209T223000Z
-SUMMARY:Alden Hellmuth
-UID:bf4a11aa-4e2a-4c12-9cdf-8431515340dd@bf4a.org
-URL:https://www.maryhalvorson.com/event-details/alden-hellmuth
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270115T203000Z
+SUMMARY:Mary Halvorson & Emmanuel Michael
+UID:048b1cd4-2b68-4a6f-ac33-1c5dc6087018@048b.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Bug Theatre\, 3654 Navajo St\, Denver\, CO 80211\, USA
 DTSTART:20261212T190000Z
 SUMMARY:Tomeka Reid Quartet
-UID:7bbefd01-da4a-4dc1-beb7-195f62984b45@7bbe.org
+UID:22961f22-8d1b-4bc6-9e93-3d2c7fe95c35@2296.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-67
 END:VEVENT
 BEGIN:VEVENT
@@ -30,7 +30,7 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270113T203000Z
 SUMMARY:Mary Halvorson & Joe Morris
-UID:96769e91-2dde-413c-a7ce-7bec14221a80@9676.org
+UID:976c3004-68fb-42ed-8d3a-28c7083cfc2c@976c.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
 END:VEVENT
 BEGIN:VEVENT
@@ -38,15 +38,7 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270116T203000Z
 SUMMARY:Mary Halvorson & Bill Frisell
-UID:b7311a62-66d8-455b-aef2-375506ace0f5@b731.org
+UID:fa47a2b1-4645-45c5-9477-614fe4276863@fa47.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270115T203000Z
-SUMMARY:Mary Halvorson & Emmanuel Michael
-UID:49292d19-2260-4162-937a-5a7a611c37a9@4929.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 END:VCALENDAR
