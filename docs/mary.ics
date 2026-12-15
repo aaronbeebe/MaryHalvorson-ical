@@ -6,15 +6,23 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270113T203000Z
 SUMMARY:Mary Halvorson & Joe Morris
-UID:d72ceaa0-be1a-4d95-b8e0-5a2c210fe3c2@d72c.org
+UID:ecd6453c-bcaf-44b2-a8c2-0555937cdee5@ecd6.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270115T203000Z
+SUMMARY:Mary Halvorson & Emmanuel Michael
+UID:3bfdbec3-bffe-4122-8838-1451e1643f61@3bfd.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270116T203000Z
 SUMMARY:Mary Halvorson & Bill Frisell
-UID:450bd537-56fa-43b5-9ca2-e2ef4a03c697@450b.org
+UID:7806bce3-e880-484c-85d0-2f0f96e91565@7806.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
 END:VEVENT
 BEGIN:VEVENT
@@ -22,15 +30,7 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270114T203000Z
 SUMMARY:Mary Halvorson & Marc Ribot
-UID:d4fe1d20-f2ae-4ca9-b2d9-3200d66eea9f@d4fe.org
+UID:bc51ae5e-4137-4cb1-b3b1-c416ef20cba0@bc51.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270115T203000Z
-SUMMARY:Mary Halvorson & Emmanuel Michael
-UID:c5cdeb96-d908-4962-ba32-ef6bac2f2689@c5cd.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 END:VCALENDAR
