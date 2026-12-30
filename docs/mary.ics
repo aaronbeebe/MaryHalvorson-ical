@@ -3,34 +3,58 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DURATION:PT2H
+LOCATION:AMR\, Rue des Alpes 10\, 1201 Genève\, Switzerland
+DTSTART:20270123T210000Z
+SUMMARY:Tomeka Reid Quartet
+UID:d37167d5-995e-40e5-8b54-cd573b5d7a1c@d371.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-71
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Albi Jazz Festival\, Place de l'Amitié entre Peuples\, Rue des Cordeliers\, 81000 Albi\, France
+DTSTART:20270127T200000Z
+SUMMARY:Tomeka Reid Quartet
+UID:fac01649-4de8-41f0-a7ad-8c2adcadf9df@fac0.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-73
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Studio\, 327 Lasuen St\, Stanford\, CA 94305\, USA
+DTSTART:20270205T190000Z
+SUMMARY:Mary Halvorson & Tomas Fujiwara
+UID:854b320b-5a1b-4954-b7a2-63d186cd3f9b@854b.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-tomas-fujiwara-13
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Krannert Center for the Performing Arts\, Krannert Center for the Performing Arts\, 500 S Goodwin Ave Rm 4-122\, Urbana\, IL 61801\, USA
+DTSTART:20270210T193000Z
+SUMMARY:Mary Halvorson: Canis Major
+UID:ffbad70a-3160-4f95-a111-e32b01c6addb@ffba.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-canis-major-43
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
 LOCATION:Brussels Jazz Festival\, Pl. Sainte-Croix\, 1050 Bruxelles\, Belgium
 DTSTART:20270120T193000Z
 SUMMARY:Tomeka Reid Quartet
-UID:31938ee3-63e5-4e36-b4c6-8e72657e334f@3193.org
+UID:89980e1c-61b4-464a-a3b2-d24d644c1e22@8998.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-68
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:Verftet\, Verftet\, Bergen\, Norway
-DTSTART:20270129T150000Z
-SUMMARY:Tomeka Reid Quartet
-UID:e6811fd5-baf9-4411-9a67-5c0be6eb67b5@e681.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-74
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:Fasching\, Kungsgatan 63\, 111 22 Stockholm\, Sweden
-DTSTART:20270131T200000Z
-SUMMARY:Tomeka Reid Quartet
-UID:b8e3c0aa-6bd2-465a-a4f5-0845c533e608@b8e3.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-75
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270113T203000Z
+SUMMARY:Mary Halvorson & Joe Morris
+UID:5832c858-abbc-4bb7-bb58-a47417ddfc52@5832.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Studio\, 327 Lasuen St\, Stanford\, CA 94305\, USA
 DTSTART:20270205T210000Z
 SUMMARY:Mary Halvorson & Tomas Fujiwara
-UID:98601780-bd06-42b4-9155-6b2c9eabbc0f@9860.org
+UID:372b49ba-a20d-47bf-8fd7-67081e538a67@372b.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-tomas-fujiwara-14
 END:VEVENT
 BEGIN:VEVENT
@@ -38,103 +62,79 @@ DURATION:PT2H
 LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
 DTSTART:20270114T203000Z
 SUMMARY:Mary Halvorson & Marc Ribot
-UID:3313f183-27e7-4a9c-99a6-ab655813a563@3313.org
+UID:8d3f586d-d41f-4bc7-9eae-aee44ff4b7aa@8d3f.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-marc-ribot-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:Albi Jazz Festival\, Place de l'Amitié entre Peuples\, Rue des Cordeliers\, 81000 Albi\, France
-DTSTART:20270127T200000Z
-SUMMARY:Tomeka Reid Quartet
-UID:b2a3059d-cdec-409c-9b6c-18723d0ba568@b2a3.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-73
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:AMR\, Rue des Alpes 10\, 1201 Genève\, Switzerland
-DTSTART:20270123T210000Z
-SUMMARY:Tomeka Reid Quartet
-UID:751dfd0f-ad89-4e34-b62d-2abd7d718d93@751d.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-71
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:Teatro Metastatio\, Via Benedetto Cairoli\, 59\, 59100 Prato PO\, Italy
-DTSTART:20270201T203000Z
-SUMMARY:Tomeka Reid Quartet
-UID:2928aa10-b98c-493e-a8ad-de88625584c3@2928.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-76
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Studio\, 327 Lasuen St\, Stanford\, CA 94305\, USA
-DTSTART:20270205T190000Z
-SUMMARY:Mary Halvorson & Tomas Fujiwara
-UID:86222928-8d12-4d50-8122-d633fff3ac2a@8622.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-tomas-fujiwara-13
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270115T203000Z
-SUMMARY:Mary Halvorson & Emmanuel Michael
-UID:cdc0fbaa-be94-4a6a-9f51-d6b4524727c7@cdc0.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:Bimhuis\, Piet Heinkade 3\, 1019 BR Amsterdam\, Netherlands
 DTSTART:20270121T203000Z
 SUMMARY:Tomeka Reid Quartet
-UID:f1de5d1d-a4e9-483e-aee9-5c4534d17b3b@f1de.org
+UID:447b25bd-de76-4c25-b1a3-12096ef34236@447b.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-69
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
-LOCATION:LantarenVenster\, Otto Reuchlinweg 996\, 3072 MD Rotterdam\, Netherlands
-DTSTART:20270122T203000Z
+LOCATION:Verftet\, Verftet\, Bergen\, Norway
+DTSTART:20270129T150000Z
 SUMMARY:Tomeka Reid Quartet
-UID:48f6ee1e-8fa4-4ea8-967b-d0134517a743@48f6.org
-URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-70
+UID:c9d9d5cb-74e3-4941-bbca-212317ac829a@c9d9.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-74
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:bee-flat\, Waisenhauspl. 30\, 3011 Bern\, Switzerland
 DTSTART:20270124T203000Z
 SUMMARY:Tomeka Reid Quartet
-UID:8bc6e532-1f60-446f-b52b-84cc54a4c195@8bc6.org
+UID:413e5f49-b237-41b3-aad8-d18b73bd2de5@413e.org
 URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-72
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270116T203000Z
-SUMMARY:Mary Halvorson & Bill Frisell
-UID:a1d6c123-834f-4395-b9bf-df296ed60226@a1d6.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
-DTSTART:20270113T203000Z
-SUMMARY:Mary Halvorson & Joe Morris
-UID:22df0baa-69a8-49de-bf10-ea4c67223833@22df.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-joe-morris-1
-END:VEVENT
-BEGIN:VEVENT
-DURATION:PT2H
-LOCATION:Krannert Center for the Performing Arts\, Krannert Center for the Performing Arts\, 500 S Goodwin Ave Rm 4-122\, Urbana\, IL 61801\, USA
-DTSTART:20270210T193000Z
-SUMMARY:Mary Halvorson: Canis Major
-UID:c613a994-b661-4304-85b5-f903e0250176@c613.org
-URL:https://www.maryhalvorson.com/event-details/mary-halvorson-canis-major-43
 END:VEVENT
 BEGIN:VEVENT
 DURATION:PT2H
 LOCATION:The Blue Note\, 17 N 9th St\, Columbia\, MO 65201\, USA
 DTSTART:20270212T200000Z
 SUMMARY:Mary Halvorson: Canis Major
-UID:1323a4d9-7352-4afc-874f-62a7dfc86def@1323.org
+UID:ed7799a7-cbab-477a-974a-ca104b55972b@ed77.org
 URL:https://www.maryhalvorson.com/event-details/mary-halvorson-canis-major-44
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Teatro Metastatio\, Via Benedetto Cairoli\, 59\, 59100 Prato PO\, Italy
+DTSTART:20270201T203000Z
+SUMMARY:Tomeka Reid Quartet
+UID:8db7b6d6-bdc3-4c9d-8cba-8fd7c6a5182f@8db7.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-76
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:Fasching\, Kungsgatan 63\, 111 22 Stockholm\, Sweden
+DTSTART:20270131T200000Z
+SUMMARY:Tomeka Reid Quartet
+UID:42e80564-6c9e-4fbc-b662-13f77b8fa95c@42e8.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-75
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:LantarenVenster\, Otto Reuchlinweg 996\, 3072 MD Rotterdam\, Netherlands
+DTSTART:20270122T203000Z
+SUMMARY:Tomeka Reid Quartet
+UID:8bab60ac-15ec-4e14-a310-bf367ab47ab8@8bab.org
+URL:https://www.maryhalvorson.com/event-details/tomeka-reid-quartet-70
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270116T203000Z
+SUMMARY:Mary Halvorson & Bill Frisell
+UID:5fa62729-93b5-4226-a48e-00f60479e676@5fa6.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-bill-frisell-1
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT2H
+LOCATION:The Stone\, 55 W 13th St\, New York\, NY 10011\, USA
+DTSTART:20270115T203000Z
+SUMMARY:Mary Halvorson & Emmanuel Michael
+UID:7d31035b-7b2b-4663-8717-e7e1c4ddf917@7d31.org
+URL:https://www.maryhalvorson.com/event-details/mary-halvorson-emmanuel-michael
 END:VEVENT
 END:VCALENDAR
